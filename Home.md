@@ -1,6 +1,6 @@
 # Welcome to the gladiator wiki!
 
-Gladiator is DoSomething.org's competition platform. It allows admins to manage competitions at scale for our members.
+Gladiator is DoSomething.org's competition platform built on the Laravel Framework. It allows admins to manage competitions at scale for our members.
 
 ## Concepts
 There are three "concepts" in Gladiator Waiting Rooms, Contests, and Competitions.
@@ -20,3 +20,6 @@ Competitions are groups of competitors that actually compete agains each other. 
 
 Waiting Rooms can be split on a rolling basis. After an admin splits a Waiting Room into Competitions, if the Waiting Room is still open, we will continue to collect signups. The admin can then split the Waiting Room into more Competitions and customize the settings for this new set of Competitions as they need. 
 
+## API
+
+Please refer to the [API Documentation](https://github.com/DoSomething/gladiator/tree/master/documentation)
