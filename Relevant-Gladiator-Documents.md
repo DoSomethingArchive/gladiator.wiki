@@ -1,0 +1,1 @@
+[Gladiator Off Site Overview - June 2017](https://docs.google.com/document/d/1oAO34A9z0BCyXY8u-DPFSJAziVxqKUDpWngcyRJC8GM/edit#heading=h.331lg9ng6ea2)
